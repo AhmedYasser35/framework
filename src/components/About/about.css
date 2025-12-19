@@ -1,0 +1,17 @@
+.title1 h2::after{
+content: ' ';
+position: absolute;
+width: 50%;
+height: 4px;
+background-color: white;
+bottom: -30px;
+left: 25%;
+}
+
+
+.star2{
+    transform: translate(176px , 0px) ;
+    background-color: #1abc9c;
+    height: 50px !important;
+    width: 50px;
+}

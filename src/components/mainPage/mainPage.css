@@ -1,0 +1,19 @@
+.text h2::after{
+content: ' ';
+position: absolute;
+width: 50%;
+height: 4px;
+background-color: white;
+bottom: 10%;
+left: 25%;
+}
+
+.star1{
+    transform: translate(168px , 13px) ;
+    background-color: #1abc9c;
+    height: 50px !important;
+    width: 50px;
+}
+.main-page{
+  background-color: #1abc9c;    
+}
