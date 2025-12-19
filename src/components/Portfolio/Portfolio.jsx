@@ -1,18 +1,21 @@
 import React from "react";
 import { useState } from "react";
 import "./portfolio.css";
+import port1 from "../../assets/poert1.png";
+import port2 from "../../assets/port2.png";
+import port3 from "../../assets/port3.png";
 export default function Portfolio() {
   const [open, setOpen] = useState(false);
   const [currentImage, setCurrentImage] = useState(null);
 
   const images = [
-    { src: "../../src/assets/poert1.png" },
-    { src: "../../src/assets/port2.png" },
-    { src: "../../src/assets/port3.png" },
-    { src: "../../src/assets/poert1.png" },
-    { src: "../../src/assets/port2.png" },
-    { src: "../../src/assets/port3.png" },
-  ];
+  { src: port1 },
+  { src: port2 },
+  { src: port3 },
+  { src: port1 },
+  { src: port2 },
+  { src: port3 }
+];
 
   const handleImageClick = (src) => {
     setCurrentImage(src);
